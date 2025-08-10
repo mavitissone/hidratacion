@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recordatorio para Mavi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-icons">
+        <div class="icon-container" style="top: 10%; left: 15%;"><img src="https://img.icons8.com/plasticine/100/000000/water-bottle.png" alt="Botella de agua"></div>
+        <div class="icon-container" style="top: 30%; right: 10%;"><img src="https://img.icons8.com/plasticine/100/000000/water-bottle.png" alt="Botella de agua"></div>
+        <div class="icon-container" style="bottom: 20%; left: 25%;"><img src="https://img.icons8.com/plasticine/100/000000/water-bottle.png" alt="Botella de agua"></div>
+        <div class="icon-container" style="bottom: 10%; right: 20%;"><img src="https://img.icons8.com/plasticine/100/000000/water-bottle.png" alt="Botella de agua"></div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h1>Mavi, ¿ya tomaste agua hoy?</h1>
+            <div class="buttons">
+                <button id="yes-btn">SI</button>
+                <button id="no-btn">NO</button>
+            </div>
+        </div>
+
+        <div id="voucher-card" class="card result-card hidden">
+            <h2>¡Felicidades!</h2>
+            <p>Este voucher es válido para una salida transitoria.</p>
+            <div class="voucher-details">
+                <p><strong>Válido para:</strong> Cine, teatro, cena o tu casa.</p>
+                <p><strong>Expira en:</strong> <span id="expiration-date"></span></p>
+            </div>
+            <a id="exchange-btn" href="#" class="exchange-button">Intercambiar</a>
+        </div>
+
+        <div id="penalty-card" class="card result-card hidden">
+            <h2>Bueno, hiciste mal.</h2>
+            <p>Ahora me debes una hamburguesa.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
